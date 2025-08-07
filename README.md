@@ -1,2 +1,2 @@
-# Data-Science-Profile
-The main profile page of me 
+# A little bit about me
+Who am I?
